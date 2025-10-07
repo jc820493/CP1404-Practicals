@@ -56,3 +56,4 @@ exponent = 0
 for i in range(0, 11):
     print(f"{base} ^{exponent:>2} is {base ** exponent:>4}")
     exponent = exponent + 1
+

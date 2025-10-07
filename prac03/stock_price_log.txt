@@ -1,0 +1,17 @@
+On day 0, price is: $10.00
+On day 1, price is: $12.75
+On day 2, price is: $12.21
+On day 3, price is: $11.78
+On day 4, price is: $11.63
+On day 5, price is: $16.41
+On day 6, price is: $16.31
+On day 7, price is: $16.28
+On day 8, price is: $41.60
+On day 9, price is: $40.88
+On day 10, price is: $39.92
+On day 11, price is: $84.34
+On day 12, price is: $206.47
+On day 13, price is: $203.58
+On day 14, price is: $470.84
+On day 15, price is: $462.08
+On day 16, price is: $1,219.36
