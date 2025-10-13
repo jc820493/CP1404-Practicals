@@ -19,7 +19,16 @@ def main():
         index_pool = generate_pick_pool(1, 6)
         # Use random indices to select a quick_pick from pick_pool
         for index in index_pool: quick_pick.append(pick_pool[index])
-    return quick_pick
+    print(quick_pick)
+    print()
+
+    index_counter = 0
+    for quickpick in range(number_of_quick_picks):
+        for pick in range(6):
+            print(f"{quick_pick[index_counter]:>4}", end="")
+            index_counter += 1
+        print()
+
 
 
 
