@@ -7,8 +7,8 @@ FILENAME = "subject_data.txt"
 
 
 def main():
-    data = load_data(FILENAME)
-    display_subject_details(data)
+    subject_info = load_data(FILENAME)
+    display_subject_details(subject_info)
     #print(data)
 
 
@@ -33,6 +33,7 @@ def load_data(filename=FILENAME):
 
 
 def display_subject_details(subject_info):
+    """Format subject_info() into user-friendly print"""
     for element in range(len(subject_info)):
         print(f"{subject_info[element][0]} is taught by {subject_info[element][1]:<12} and has {subject_info[element][2]:>3} students")
 
