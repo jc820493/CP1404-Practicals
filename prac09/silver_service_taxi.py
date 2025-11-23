@@ -12,4 +12,4 @@ class SilverServiceTaxi(Taxi):
         return Taxi.get_fare(self) + self.flagfall
 
     def __str__(self):
-        return f"{self.name}, fuel={self.fuel}, odo={self._odometer}, {self.current_fare_distance} on current fare, ${self.price_per_km}/km plus ${self.flagfall}"
+        return f"{self.name}, fuel={self.fuel}, odo={self._odometer}, {self.current_fare_distance} on current fare, ${self.price_per_km}/km plus flagfall of ${self.flagfall:.2f}"
